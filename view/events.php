@@ -87,6 +87,7 @@ try {
                                         Eliminar evento
                                     </button>
                                 </form>
+                                
 
                                 <!-- Botón Editar agregado -->
                                 <button class="edit-event-btn" 
